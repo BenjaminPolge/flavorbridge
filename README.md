@@ -2,11 +2,6 @@
 
 <img src="assets/banner.svg" alt="FlavorBridge: a frying pan with aroma molecules rising like steam. Your AI sous-chef with a PhD in flavor chemistry." width="100%">
 
-</div>
-
-<div align="center">
-
-**Your AI sous-chef with a PhD in flavor chemistry.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Claude Skill](https://img.shields.io/badge/Claude-skill-d97757.svg)](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)
