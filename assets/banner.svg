@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 -14 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">FlavorBridge</title>
+  <desc id="desc">A frying pan with aroma molecules rising from it like steam, next to the FlavorBridge name and the tagline "Your AI sous-chef with a PhD in flavor chemistry."</desc>
+  <style>
+    .ink    { fill: #1f2328; }
+    .stroke { stroke: #1f2328; }
+    .muted  { fill: #59636e; }
+    .steam  { stroke: #8c959f; }
+    .accent { fill: #d9622b; }
+    .astroke{ stroke: #d9622b; }
+    .pan    { fill: #2d333b; }
+    .rim    { fill: #444c56; }
+    .oil    { fill: #f2b86b; }
+    .word   { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      .ink    { fill: #e6edf3; }
+      .stroke { stroke: #e6edf3; }
+      .muted  { fill: #9198a1; }
+      .steam  { stroke: #6e7681; }
+      .pan    { fill: #3d444d; }
+      .rim    { fill: #656c76; }
+    }
+  </style>
+
+  <!-- steam -->
+  <g class="steam" fill="none" stroke-width="5" stroke-linecap="round" opacity="0.8">
+    <path d="M220 150 C 205 128, 238 112, 222 88"/>
+    <path d="M300 146 C 285 120, 318 102, 302 74"/>
+    <path d="M380 150 C 365 128, 398 112, 382 88"/>
+  </g>
+
+  <!-- molecules rising: naphthalene-like pair (left), benzene with ring (right), small ring (top) -->
+  <g fill="none" stroke-width="5" stroke-linejoin="round">
+    <g class="astroke">
+      <polygon points="170,70 190,58 210,70 210,94 190,106 170,94"/>
+      <polygon points="210,70 230,58 250,70 250,94 230,106 210,94"/>
+    </g>
+    <g class="astroke">
+      <polygon points="370,52 394,38 418,52 418,80 394,94 370,80"/>
+      <circle cx="394" cy="66" r="11"/>
+      <line x1="418" y1="52" x2="440" y2="40" stroke-linecap="round"/>
+    </g>
+    <g class="astroke" opacity="0.85">
+      <polygon points="290,18 302,11 314,18 314,32 302,39 290,32"/>
+    </g>
+  </g>
+  <g class="accent">
+    <circle cx="446" cy="36" r="6"/>
+  </g>
+
+  <!-- pan -->
+  <rect class="pan" x="470" y="186" width="112" height="20" rx="10" transform="rotate(-8 470 196)"/>
+  <circle class="rim" cx="569" cy="181" r="5"/>
+  <path class="pan" d="M120 190 L 140 262 C 146 282, 166 292, 190 292 L 410 292 C 434 292, 454 282, 460 262 L 480 190 Z"/>
+  <ellipse class="rim" cx="300" cy="190" rx="182" ry="34"/>
+  <ellipse class="oil" cx="300" cy="192" rx="160" ry="24"/>
+  <ellipse class="accent" cx="250" cy="194" rx="40" ry="10" opacity="0.55"/>
+  <ellipse class="accent" cx="350" cy="190" rx="28" ry="7" opacity="0.45"/>
+
+  <!-- wordmark -->
+  <text class="word ink" x="636" y="196" font-size="104" font-weight="800" letter-spacing="-2">Flavor<tspan class="accent">Bridge</tspan></text>
+  <text class="word muted" x="640" y="250" font-size="28" font-weight="500">Your AI sous-chef with a PhD in flavor chemistry.</text>
+</svg>
